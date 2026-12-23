@@ -1,0 +1,22 @@
+name: Notify users
+run-name: ${{ github.event_name == 'workflow_dispatch' && 'Check the key' || github.event.client_payload.title || 'New wallpapers' }}
+
+# "Notify users" in the admin app starts this. Started by hand it only checks the
+# key and sends nothing.
+on:
+  repository_dispatch:
+    types: [notify]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  notify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - run: node .github/notify.js
+        env:
+          FIREBASE_KEY: ${{ secrets.FIREBASE_KEY }}
