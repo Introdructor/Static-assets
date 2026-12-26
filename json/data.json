@@ -1,6 +1,27 @@
 [
   {
     "author": "Introdructor",
+    "name": "tonight-s-programme",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/tonight-s-programme-1798254021868453.png",
+    "collections": "Animals",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/tonight-s-programme-1798254021868453.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "waiting-for-rain-to-be-funny",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/waiting-for-rain-to-be-funny-1798254021868478.png",
+    "collections": "Animals",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/waiting-for-rain-to-be-funny-1798254021868478.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "wake-me-when-it-s-kind-outside",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/wake-me-when-it-s-kind-outside-1798254021868485.png",
+    "collections": "Animals",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/wake-me-when-it-s-kind-outside-1798254021868485.jpg"
+  },
+  {
+    "author": "Introdructor",
     "name": "interview-with-the-light",
     "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/interview-with-the-light-1798253847559434.png",
     "collections": "Nature",
