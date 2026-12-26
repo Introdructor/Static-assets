@@ -1,6 +1,405 @@
 [
   {
     "author": "Introdructor",
+    "name": "admit-one-bring-two",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/admit-one-bring-two-1798282189341977.png",
+    "collections": "Typography",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/admit-one-bring-two-1798282189341977.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "be-kind-rewind",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/be-kind-rewind-1798282189341986.png",
+    "collections": "Typography",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/be-kind-rewind-1798282189341986.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "hello-it-said",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/hello-it-said-1798282189341989.png",
+    "collections": "Typography",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/hello-it-said-1798282189341989.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "kite-tail",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/kite-tail-1798282189341992.png",
+    "collections": "Typography",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/kite-tail-1798282189341992.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "knitted",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/knitted-1798282189341995.png",
+    "collections": "Typography",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/knitted-1798282189341995.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "library-card",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/library-card-1798282189341997.png",
+    "collections": "Typography",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/library-card-1798282189341997.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "loading-patience",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/loading-patience-1798282189342000.png",
+    "collections": "Typography",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/loading-patience-1798282189342000.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "loud",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/loud-1798282189342001.png",
+    "collections": "Typography",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/loud-1798282189342001.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "matryoshka",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/matryoshka-1798282189342004.png",
+    "collections": "Typography",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/matryoshka-1798282189342004.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "mind-the-gap",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/mind-the-gap-1798282189342007.png",
+    "collections": "Typography",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/mind-the-gap-1798282189342007.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "mirror-writing",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/mirror-writing-1798282189342009.png",
+    "collections": "Typography",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/mirror-writing-1798282189342009.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "mixtape-for-the-drive-home",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/mixtape-for-the-drive-home-1798282189342014.png",
+    "collections": "Typography",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/mixtape-for-the-drive-home-1798282189342014.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "moon-phases-of-no",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/moon-phases-of-no-1798282189342017.png",
+    "collections": "Typography",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/moon-phases-of-no-1798282189342017.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "morning-edition",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/morning-edition-1798282189342020.png",
+    "collections": "Typography",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/morning-edition-1798282189342020.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "night-shift-of-the-alphabet",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/night-shift-of-the-alphabet-1798282189342024.png",
+    "collections": "Typography",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/night-shift-of-the-alphabet-1798282189342024.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "note-on-the-fridge",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/note-on-the-fridge-1798282189342027.png",
+    "collections": "Typography",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/note-on-the-fridge-1798282189342027.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "parking-ticket",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/parking-ticket-1798282189342031.png",
+    "collections": "Typography",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/parking-ticket-1798282189342031.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "postage-due",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/postage-due-1798282189342033.png",
+    "collections": "Typography",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/postage-due-1798282189342033.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "postcard-from-here",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/postcard-from-here-1798282189342036.png",
+    "collections": "Typography",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/postcard-from-here-1798282189342036.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "punchline",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/punchline-1798282189342038.png",
+    "collections": "Typography",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/punchline-1798282189342038.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "read-the-room",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/read-the-room-1798282189342041.png",
+    "collections": "Typography",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/read-the-room-1798282189342041.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "receipt-for-a-good-day",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/receipt-for-a-good-day-1798282189342045.png",
+    "collections": "Typography",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/receipt-for-a-good-day-1798282189342045.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "recipe-for-tuesday",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/recipe-for-tuesday-1798282189342048.png",
+    "collections": "Typography",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/recipe-for-tuesday-1798282189342048.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "redacted",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/redacted-1798282189342050.png",
+    "collections": "Typography",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/redacted-1798282189342050.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "rim-shot",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/rim-shot-1798282189342052.png",
+    "collections": "Typography",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/rim-shot-1798282189342052.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "ripple 2",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/ripple-2-1798282189342055.png",
+    "collections": "Typography",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/ripple-2-1798282189342055.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "room-207",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/room-207-1798282189342058.png",
+    "collections": "Typography",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/room-207-1798282189342058.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "shadow-of-a-doubt",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/shadow-of-a-doubt-1798282189342061.png",
+    "collections": "Typography",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/shadow-of-a-doubt-1798282189342061.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "shelf-life",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/shelf-life-1798282189342063.png",
+    "collections": "Typography",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/shelf-life-1798282189342063.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "shredder",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/shredder-1798282189342065.png",
+    "collections": "Typography",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/shredder-1798282189342065.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "sleep-mode",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/sleep-mode-1798282189342067.png",
+    "collections": "Typography",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/sleep-mode-1798282189342067.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "slow-down",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/slow-down-1798282189342070.png",
+    "collections": "Typography",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/slow-down-1798282189342070.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "small-talk",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/small-talk-1798282189342074.png",
+    "collections": "Typography",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/small-talk-1798282189342074.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "speed-reading",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/speed-reading-1798282189342076.png",
+    "collections": "Typography",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/speed-reading-1798282189342076.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "spiral-of-thought",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/spiral-of-thought-1798282189342079.png",
+    "collections": "Typography",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/spiral-of-thought-1798282189342079.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "stairs 2",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/stairs-2-1798282189342082.png",
+    "collections": "Typography",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/stairs-2-1798282189342082.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "stamp-of-approval",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/stamp-of-approval-1798282189342084.png",
+    "collections": "Typography",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/stamp-of-approval-1798282189342084.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "still",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/still-1798282189342086.png",
+    "collections": "Typography",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/still-1798282189342086.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "sunday-written-large",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/sunday-written-large-1798282189342089.png",
+    "collections": "Typography",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/sunday-written-large-1798282189342089.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "tall-order",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/tall-order-1798282189342092.png",
+    "collections": "Typography",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/tall-order-1798282189342092.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "tangled-up",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/tangled-up-1798282189342094.png",
+    "collections": "Typography",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/tangled-up-1798282189342094.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "terms-and-conditions",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/terms-and-conditions-1798282189342097.png",
+    "collections": "Typography",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/terms-and-conditions-1798282189342097.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "tide-table-for-moods",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/tide-table-for-moods-1798282189342100.png",
+    "collections": "Typography",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/tide-table-for-moods-1798282189342100.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "tip-of-the-tongue",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/tip-of-the-tongue-1798282189342104.png",
+    "collections": "Typography",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/tip-of-the-tongue-1798282189342104.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "tuning-in",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/tuning-in-1798282189342106.png",
+    "collections": "Typography",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/tuning-in-1798282189342106.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "typewriter-jam",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/typewriter-jam-1798282189342109.png",
+    "collections": "Typography",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/typewriter-jam-1798282189342109.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "under-construction",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/under-construction-1798282189342111.png",
+    "collections": "Typography",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/under-construction-1798282189342111.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "under-the-surface",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/under-the-surface-1798282189342114.png",
+    "collections": "Typography",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/under-the-surface-1798282189342114.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "undertone",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/undertone-1798282189342116.png",
+    "collections": "Typography",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/undertone-1798282189342116.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "undo-the-knot-in-you",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/undo-the-knot-in-you-1798282189342120.png",
+    "collections": "Typography",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/undo-the-knot-in-you-1798282189342120.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "unravel",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/unravel-1798282189342122.png",
+    "collections": "Typography",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/unravel-1798282189342122.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "upside-of-down",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/upside-of-down-1798282189342125.png",
+    "collections": "Typography",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/upside-of-down-1798282189342125.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "volume-knob",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/volume-knob-1798282189342127.png",
+    "collections": "Typography",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/volume-knob-1798282189342127.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "vowels-on-holiday",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/vowels-on-holiday-1798282189342130.png",
+    "collections": "Typography",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/vowels-on-holiday-1798282189342130.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "weather-report",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/weather-report-1798282189342132.png",
+    "collections": "Typography",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/weather-report-1798282189342132.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "whisper",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/whisper-1798282189342134.png",
+    "collections": "Typography",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/whisper-1798282189342134.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "window-seat",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/window-seat-1798282189342136.png",
+    "collections": "Typography",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/window-seat-1798282189342136.jpg"
+  },
+  {
+    "author": "Introdructor",
     "name": "alphabet-soup",
     "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/alphabet-soup-1798281710123455.png",
     "collections": "Typography",
