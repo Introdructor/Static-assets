@@ -1,6 +1,713 @@
 [
   {
     "author": "Introdructor",
+    "name": "aim-later",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/aim-later-1798254888282856.png",
+    "collections": "Minimals",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/aim-later-1798254888282856.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "already-gone",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/already-gone-1798254888282867.png",
+    "collections": "Minimals",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/already-gone-1798254888282867.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "amber",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/amber-1798254888282870.png",
+    "collections": "Minimals",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/amber-1798254888282870.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "applause-machine",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/applause-machine-1798254888282873.png",
+    "collections": "Minimals",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/applause-machine-1798254888282873.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "b-17-obviously",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/b-17-obviously-1798254888282880.png",
+    "collections": "Minimals",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/b-17-obviously-1798254888282880.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "base-camp",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/base-camp-1798254888282883.png",
+    "collections": "Minimals",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/base-camp-1798254888282883.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "clearing",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/clearing-1798254888282886.png",
+    "collections": "Minimals",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/clearing-1798254888282886.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "coming-undone",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/coming-undone-1798254888282889.png",
+    "collections": "Minimals",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/coming-undone-1798254888282889.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "draft-eleven",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/draft-eleven-1798254888282892.png",
+    "collections": "Minimals",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/draft-eleven-1798254888282892.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "draw-the-horizon",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/draw-the-horizon-1798254888282895.png",
+    "collections": "Minimals",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/draw-the-horizon-1798254888282895.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "drop-in",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/drop-in-1798254888282897.png",
+    "collections": "Minimals",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/drop-in-1798254888282897.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "dust-in-the-beam",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/dust-in-the-beam-1798254888282901.png",
+    "collections": "Minimals",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/dust-in-the-beam-1798254888282901.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "enough",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/enough-1798254888282903.png",
+    "collections": "Minimals",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/enough-1798254888282903.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "every-direction-is-yours",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/every-direction-is-yours-1798254888282907.png",
+    "collections": "Minimals",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/every-direction-is-yours-1798254888282907.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "for-emergencies-and-dogs",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/for-emergencies-and-dogs-1798254888282911.png",
+    "collections": "Minimals",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/for-emergencies-and-dogs-1798254888282911.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "found-it",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/found-it-1798254888282914.png",
+    "collections": "Minimals",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/found-it-1798254888282914.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "frame-what-matters",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/frame-what-matters-1798254888282918.png",
+    "collections": "Minimals",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/frame-what-matters-1798254888282918.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "going-down-to-come-up",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/going-down-to-come-up-1798254888282923.png",
+    "collections": "Minimals",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/going-down-to-come-up-1798254888282923.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "hatching",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/hatching-1798254888282925.png",
+    "collections": "Minimals",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/hatching-1798254888282925.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "hill-street-handbrake-on",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/hill-street-handbrake-on-1798254888282929.png",
+    "collections": "Minimals",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/hill-street-handbrake-on-1798254888282929.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "hills-folded",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/hills-folded-1798254888282932.png",
+    "collections": "Minimals",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/hills-folded-1798254888282932.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "home-wherever-it-is-parked",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/home-wherever-it-is-parked-1798254888282936.png",
+    "collections": "Minimals",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/home-wherever-it-is-parked-1798254888282936.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "idea-40-watts",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/idea-40-watts-1798254888282940.png",
+    "collections": "Minimals",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/idea-40-watts-1798254888282940.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "kept-for-you",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/kept-for-you-1798254888282942.png",
+    "collections": "Minimals",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/kept-for-you-1798254888282942.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "knob-twiddler",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/knob-twiddler-1798254888282945.png",
+    "collections": "Minimals",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/knob-twiddler-1798254888282945.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "lane-splitter",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/lane-splitter-1798254888282948.png",
+    "collections": "Minimals",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/lane-splitter-1798254888282948.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "last-booth-in-the-county",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/last-booth-in-the-county-1798254888282953.png",
+    "collections": "Minimals",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/last-booth-in-the-county-1798254888282953.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "last-round",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/last-round-1798254888282956.png",
+    "collections": "Minimals",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/last-round-1798254888282956.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "let-the-wind-in",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/let-the-wind-in-1798254888282959.png",
+    "collections": "Minimals",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/let-the-wind-in-1798254888282959.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "mending-the-edge",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/mending-the-edge-1798254888282962.png",
+    "collections": "Minimals",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/mending-the-edge-1798254888282962.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "midnight-brass",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/midnight-brass-1798254888282965.png",
+    "collections": "Minimals",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/midnight-brass-1798254888282965.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "monolith_wallpaper_2400x5050",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/monolith-wallpaper-2400x5050-1798254888282969.png",
+    "collections": "Minimals",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/monolith-wallpaper-2400x5050-1798254888282969.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "neighborhood",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/neighborhood-1798254888282973.png",
+    "collections": "Minimals",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/neighborhood-1798254888282973.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "no-mail-today",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/no-mail-today-1798254888282976.png",
+    "collections": "Minimals",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/no-mail-today-1798254888282976.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "nodding-off-since-1934",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/nodding-off-since-1934-1798254888282981.png",
+    "collections": "Minimals",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/nodding-off-since-1934-1798254888282981.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "noise-cancelled",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/noise-cancelled-1798254888282983.png",
+    "collections": "Minimals",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/noise-cancelled-1798254888282983.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "on-the-hour-without-shame",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/on-the-hour-without-shame-1798254888282988.png",
+    "collections": "Minimals",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/on-the-hour-without-shame-1798254888282988.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "one-hundred-and-eighty",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/one-hundred-and-eighty-1798254888282992.png",
+    "collections": "Minimals",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/one-hundred-and-eighty-1798254888282992.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "one-key",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/one-key-1798254888282994.png",
+    "collections": "Minimals",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/one-key-1798254888282994.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "one-way",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/one-way-1798254888282996.png",
+    "collections": "Minimals",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/one-way-1798254888282996.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "only-when-it-moves",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/only-when-it-moves-1798254888283000.png",
+    "collections": "Minimals",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/only-when-it-moves-1798254888283000.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "paddle-on-the-left",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/paddle-on-the-left-1798254888283004.png",
+    "collections": "Minimals",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/paddle-on-the-left-1798254888283004.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "palm-reader",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/palm-reader-1798254888283007.png",
+    "collections": "Minimals",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/palm-reader-1798254888283007.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "patched-up",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/patched-up-1798254888283009.png",
+    "collections": "Minimals",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/patched-up-1798254888283009.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "patient-giant",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/patient-giant-1798254888283012.png",
+    "collections": "Minimals",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/patient-giant-1798254888283012.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "player-two-is-asleep",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/player-two-is-asleep-1798254888283016.png",
+    "collections": "Minimals",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/player-two-is-asleep-1798254888283016.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "pull-back",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/pull-back-1798254888283018.png",
+    "collections": "Minimals",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/pull-back-1798254888283018.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "pull",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/pull-1798254888283020.png",
+    "collections": "Minimals",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/pull-1798254888283020.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "purple-pressed",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/purple-pressed-1798254888283023.png",
+    "collections": "Minimals",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/purple-pressed-1798254888283023.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "rest-is-a-beat",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/rest-is-a-beat-1798254888283026.png",
+    "collections": "Minimals",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/rest-is-a-beat-1798254888283026.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "same-stroke",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/same-stroke-1798254888283029.png",
+    "collections": "Minimals",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/same-stroke-1798254888283029.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "seven-skips",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/seven-skips-1798254888283032.png",
+    "collections": "Minimals",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/seven-skips-1798254888283032.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "shelf-to-sky-window",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/shelf-to-sky-window-1798254888283035.png",
+    "collections": "Minimals",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/shelf-to-sky-window-1798254888283035.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "six-sides-every-time",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/six-sides-every-time-1798254888283039.png",
+    "collections": "Minimals",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/six-sides-every-time-1798254888283039.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "slightly-off",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/slightly-off-1798254888283042.png",
+    "collections": "Minimals",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/slightly-off-1798254888283042.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "slow-reveal",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/slow-reveal-1798254888283044.png",
+    "collections": "Minimals",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/slow-reveal-1798254888283044.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "snooze-is-a-verb",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/snooze-is-a-verb-1798254888283048.png",
+    "collections": "Minimals",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/snooze-is-a-verb-1798254888283048.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "somebody-left-the-visor-up",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/somebody-left-the-visor-up-1798254888283053.png",
+    "collections": "Minimals",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/somebody-left-the-visor-up-1798254888283053.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "someones-home",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/someones-home-1798254888283055.png",
+    "collections": "Minimals",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/someones-home-1798254888283055.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "spine-of-the-night",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/spine-of-the-night-1798254888283059.png",
+    "collections": "Minimals",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/spine-of-the-night-1798254888283059.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "stairs-to-a-better-angle",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/stairs-to-a-better-angle-1798254888283063.png",
+    "collections": "Minimals",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/stairs-to-a-better-angle-1798254888283063.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "star-at-the-bottom",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/star-at-the-bottom-1798254888283067.png",
+    "collections": "Minimals",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/star-at-the-bottom-1798254888283067.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "straight-through",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/straight-through-1798254888283070.png",
+    "collections": "Minimals",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/straight-through-1798254888283070.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "sunday-money",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/sunday-money-1798254888283073.png",
+    "collections": "Minimals",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/sunday-money-1798254888283073.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "table-for-giants",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/table-for-giants-1798254888283080.png",
+    "collections": "Minimals",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/table-for-giants-1798254888283080.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "take-forty-one",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/take-forty-one-1798254888283083.png",
+    "collections": "Minimals",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/take-forty-one-1798254888283083.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "tallest-until-tuesday",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/tallest-until-tuesday-1798254888283087.png",
+    "collections": "Minimals",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/tallest-until-tuesday-1798254888283087.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "ten-gallons-one-opinion",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/ten-gallons-one-opinion-1798254888283090.png",
+    "collections": "Minimals",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/ten-gallons-one-opinion-1798254888283090.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "the-argument-overhead",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/the-argument-overhead-1798254888283094.png",
+    "collections": "Minimals",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/the-argument-overhead-1798254888283094.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "the-leap",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/the-leap-1798254888283096.png",
+    "collections": "Minimals",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/the-leap-1798254888283096.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "the-next-one-lamp",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/the-next-one-lamp-1798254888283100.png",
+    "collections": "Minimals",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/the-next-one-lamp-1798254888283100.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "the-one-that-stood",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/the-one-that-stood-1798254888283104.png",
+    "collections": "Minimals",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/the-one-that-stood-1798254888283104.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "the-piece-you-were-looking-for",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/the-piece-you-were-looking-for-1798254888283109.png",
+    "collections": "Minimals",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/the-piece-you-were-looking-for-1798254888283109.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "the-smallest-ripple",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/the-smallest-ripple-1798254888283112.png",
+    "collections": "Minimals",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/the-smallest-ripple-1798254888283112.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "the-spill",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/the-spill-1798254888283115.png",
+    "collections": "Minimals",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/the-spill-1798254888283115.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "the-switch",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/the-switch-1798254888283117.png",
+    "collections": "Minimals",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/the-switch-1798254888283117.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "the-wall-was-beige",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/the-wall-was-beige-1798254888283121.png",
+    "collections": "Minimals",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/the-wall-was-beige-1798254888283121.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "the-works",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/the-works-1798254888283123.png",
+    "collections": "Minimals",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/the-works-1798254888283123.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "through-the-keyhole",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/through-the-keyhole-1798254888283127.png",
+    "collections": "Minimals",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/through-the-keyhole-1798254888283127.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "to-whoever-finds-this",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/to-whoever-finds-this-1798254888283131.png",
+    "collections": "Minimals",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/to-whoever-finds-this-1798254888283131.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "tonight-only-again",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/tonight-only-again-1798254888283134.png",
+    "collections": "Minimals",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/tonight-only-again-1798254888283134.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "top-deck-front-row",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/top-deck-front-row-1798254888283138.png",
+    "collections": "Minimals",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/top-deck-front-row-1798254888283138.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "toward-it",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/toward-it-1798254888283140.png",
+    "collections": "Minimals",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/toward-it-1798254888283140.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "trailers-do-not-count",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/trailers-do-not-count-1798254888283144.png",
+    "collections": "Minimals",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/trailers-do-not-count-1798254888283144.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "true-north",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/true-north-1798254888283147.png",
+    "collections": "Minimals",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/true-north-1798254888283147.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "turn-the-page",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/turn-the-page-1798254888283150.png",
+    "collections": "Minimals",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/turn-the-page-1798254888283150.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "twenty-fathoms-of-privacy",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/twenty-fathoms-of-privacy-1798254888283154.png",
+    "collections": "Minimals",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/twenty-fathoms-of-privacy-1798254888283154.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "two-in-a-glass",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/two-in-a-glass-1798254888283158.png",
+    "collections": "Minimals",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/two-in-a-glass-1798254888283158.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "two-moons-over-route-9",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/two-moons-over-route-9-1798254888283162.png",
+    "collections": "Minimals",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/two-moons-over-route-9-1798254888283162.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "two-mountains-one-of-them-wet",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/two-mountains-one-of-them-wet-1798254888283168.png",
+    "collections": "Minimals",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/two-mountains-one-of-them-wet-1798254888283168.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "umbrella-indoors",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/umbrella-indoors-1798254888283171.png",
+    "collections": "Minimals",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/umbrella-indoors-1798254888283171.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "under-winter",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/under-winter-1798254888283173.png",
+    "collections": "Minimals",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/under-winter-1798254888283173.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "unplugged",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/unplugged-1798254888283176.png",
+    "collections": "Minimals",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/unplugged-1798254888283176.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "upright",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/upright-1798254888283178.png",
+    "collections": "Minimals",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/upright-1798254888283178.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "vacancy",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/vacancy-1798254888283180.png",
+    "collections": "Minimals",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/vacancy-1798254888283180.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "volume-is-a-personality",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/volume-is-a-personality-1798254888283184.png",
+    "collections": "Minimals",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/volume-is-a-personality-1798254888283184.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "walked-in-a-circle",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/walked-in-a-circle-1798254888283188.png",
+    "collections": "Minimals",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/walked-in-a-circle-1798254888283188.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "warm-inside-the-cold",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/warm-inside-the-cold-1798254888283192.png",
+    "collections": "Minimals",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/warm-inside-the-cold-1798254888283192.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "where-you-left-off",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/where-you-left-off-1798254888283196.png",
+    "collections": "Minimals",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/where-you-left-off-1798254888283196.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "winter-s-xylophone",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/winter-s-xylophone-1798254888283199.png",
+    "collections": "Minimals",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/winter-s-xylophone-1798254888283199.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "you-smell-it-before-you-see-it",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/you-smell-it-before-you-see-it-1798254888283206.png",
+    "collections": "Minimals",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/you-smell-it-before-you-see-it-1798254888283206.jpg"
+  },
+  {
+    "author": "Introdructor",
     "name": "tonight-s-programme",
     "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/tonight-s-programme-1798254021868453.png",
     "collections": "Animals",
