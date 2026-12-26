@@ -1,6 +1,188 @@
 [
   {
     "author": "Introdructor",
+    "name": "06_Crossing",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/06-crossing-1798290498871799.png",
+    "collections": "Amoled",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/06-crossing-1798290498871799.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "07_Summit",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/07-summit-1798290498871812.png",
+    "collections": "Amoled",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/07-summit-1798290498871812.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "09_Camp",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/09-camp-1798290498871816.png",
+    "collections": "Amoled",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/09-camp-1798290498871816.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "call-home (1)",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/call-home-1-1798290498871821.png",
+    "collections": "Amoled",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/call-home-1-1798290498871821.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "call-home-panes",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/call-home-panes-1798290498871827.png",
+    "collections": "Amoled",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/call-home-panes-1798290498871827.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "call-home",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/call-home-1798290498871833.png",
+    "collections": "Amoled",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/call-home-1798290498871833.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "camp-light",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/camp-light-1798290498871835.png",
+    "collections": "Amoled",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/camp-light-1798290498871835.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "come-in",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/come-in-1798290498871837.png",
+    "collections": "Amoled",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/come-in-1798290498871837.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "hilltop",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/hilltop-1798290498871840.png",
+    "collections": "Amoled",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/hilltop-1798290498871840.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "home-late",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/home-late-1798290498871842.png",
+    "collections": "Amoled",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/home-late-1798290498871842.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "kept-light",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/kept-light-1798290498871846.png",
+    "collections": "Amoled",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/kept-light-1798290498871846.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "lakeside",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/lakeside-1798290498871848.png",
+    "collections": "Amoled",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/lakeside-1798290498871848.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "last-lamp",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/last-lamp-1798290498871850.png",
+    "collections": "Amoled",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/last-lamp-1798290498871850.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "last-train",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/last-train-1798290498871853.png",
+    "collections": "Amoled",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/last-train-1798290498871853.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "left-behind",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/left-behind-1798290498871857.png",
+    "collections": "Amoled",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/left-behind-1798290498871857.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "night-chai",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/night-chai-1798290498871860.png",
+    "collections": "Amoled",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/night-chai-1798290498871860.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "night-watch",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/night-watch-1798290498871864.png",
+    "collections": "Amoled",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/night-watch-1798290498871864.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "only-the-light",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/only-the-light-1798290498871867.png",
+    "collections": "Amoled",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/only-the-light-1798290498871867.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "still-crown",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/still-crown-1798290498871870.png",
+    "collections": "Amoled",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/still-crown-1798290498871870.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "still-swinging",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/still-swinging-1798290498871873.png",
+    "collections": "Amoled",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/still-swinging-1798290498871873.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "still-waiting",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/still-waiting-1798290498871876.png",
+    "collections": "Amoled",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/still-waiting-1798290498871876.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "the-way-in",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/the-way-in-1798290498871881.png",
+    "collections": "Amoled",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/the-way-in-1798290498871881.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "treehouse",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/treehouse-1798290498871884.png",
+    "collections": "Amoled",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/treehouse-1798290498871884.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "valley-lights",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/valley-lights-1798290498871887.png",
+    "collections": "Amoled",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/valley-lights-1798290498871887.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "waiting-up",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/waiting-up-1798290498871890.png",
+    "collections": "Amoled",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/waiting-up-1798290498871890.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "way-home",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/way-home-1798290498871893.png",
+    "collections": "Amoled",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/way-home-1798290498871893.jpg"
+  },
+  {
+    "author": "Introdructor",
     "name": "accordion",
     "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/accordion-1798288212487294.png",
     "collections": "Gradients",
