@@ -1,6 +1,237 @@
 [
   {
     "author": "Introdructor",
+    "name": "alphabet-soup",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/alphabet-soup-1798281710123455.png",
+    "collections": "Typography",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/alphabet-soup-1798281710123455.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "balance 2",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/balance-2-1798281710123458.png",
+    "collections": "Typography",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/balance-2-1798281710123458.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "bend-before-break",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/bend-before-break-1798281710123460.png",
+    "collections": "Typography",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/bend-before-break-1798281710123460.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "birds-on-the-word",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/birds-on-the-word-1798281710123462.png",
+    "collections": "Typography",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/birds-on-the-word-1798281710123462.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "blueprint-of-tomorrow",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/blueprint-of-tomorrow-1798281710123465.png",
+    "collections": "Typography",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/blueprint-of-tomorrow-1798281710123465.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "braided-sentence",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/braided-sentence-1798281710123466.png",
+    "collections": "Typography",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/braided-sentence-1798281710123466.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "candle-that-says-so",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/candle-that-says-so-1798281710123468.png",
+    "collections": "Typography",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/candle-that-says-so-1798281710123468.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "chalk-it-up",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/chalk-it-up-1798281710123469.png",
+    "collections": "Typography",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/chalk-it-up-1798281710123469.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "compass-rose-of-maybe",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/compass-rose-of-maybe-1798281710123471.png",
+    "collections": "Typography",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/compass-rose-of-maybe-1798281710123471.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "constellation-of-a-name",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/constellation-of-a-name-1798281710123473.png",
+    "collections": "Typography",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/constellation-of-a-name-1798281710123473.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "crossword-for-two",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/crossword-for-two-1798281710123475.png",
+    "collections": "Typography",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/crossword-for-two-1798281710123475.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "ctrl-z",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/ctrl-z-1798281710123476.png",
+    "collections": "Typography",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/ctrl-z-1798281710123476.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "cut-here",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/cut-here-1798281710123477.png",
+    "collections": "Typography",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/cut-here-1798281710123477.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "dictionary-home",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/dictionary-home-1798281710123478.png",
+    "collections": "Typography",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/dictionary-home-1798281710123478.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "echo",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/echo-1798281710123479.png",
+    "collections": "Typography",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/echo-1798281710123479.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "eclipsed",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/eclipsed-1798281710123480.png",
+    "collections": "Typography",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/eclipsed-1798281710123480.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "everything-is-fine",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/everything-is-fine-1798281710123482.png",
+    "collections": "Typography",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/everything-is-fine-1798281710123482.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "exit-wound-of-a-word",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/exit-wound-of-a-word-1798281710123485.png",
+    "collections": "Typography",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/exit-wound-of-a-word-1798281710123485.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "eye-test",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/eye-test-1798281710123486.png",
+    "collections": "Typography",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/eye-test-1798281710123486.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "falling-leaves",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/falling-leaves-1798281710123487.png",
+    "collections": "Typography",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/falling-leaves-1798281710123487.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "fold-in-the-map",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/fold-in-the-map-1798281710123488.png",
+    "collections": "Typography",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/fold-in-the-map-1798281710123488.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "fragile",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/fragile-1798281710123489.png",
+    "collections": "Typography",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/fragile-1798281710123489.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "gap-year",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/gap-year-1798281710123490.png",
+    "collections": "Typography",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/gap-year-1798281710123490.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "good-bones",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/good-bones-1798281710123491.png",
+    "collections": "Typography",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/good-bones-1798281710123491.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "gravity-wins",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/gravity-wins-1798281710123492.png",
+    "collections": "Typography",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/gravity-wins-1798281710123492.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "growing-pains",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/growing-pains-1798281710123493.png",
+    "collections": "Typography",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/growing-pains-1798281710123493.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "half-past-lonely",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/half-past-lonely-1798281710123496.png",
+    "collections": "Typography",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/half-past-lonely-1798281710123496.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "handle-with-verbs",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/handle-with-verbs-1798281710123497.png",
+    "collections": "Typography",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/handle-with-verbs-1798281710123497.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "haze",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/haze-1798281710123498.png",
+    "collections": "Typography",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/haze-1798281710123498.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "heartbeat-transcribed",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/heartbeat-transcribed-1798281710123499.png",
+    "collections": "Typography",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/heartbeat-transcribed-1798281710123499.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "heavy-heart",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/heavy-heart-1798281710123500.png",
+    "collections": "Typography",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/heavy-heart-1798281710123500.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "ice-cream-truck",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/ice-cream-truck-1798281710123502.png",
+    "collections": "Typography",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/ice-cream-truck-1798281710123502.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "almost",
+    "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/almost-1798281710123504.png",
+    "collections": "Typography",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/thumbnails/almost-1798281710123504.jpg"
+  },
+  {
+    "author": "Introdructor",
     "name": "aim-later",
     "url": "https://raw.githubusercontent.com/Introdructor/Static-assets/main/wallpapers/aim-later-1798254888282856.png",
     "collections": "Minimals",
